@@ -1,0 +1,2 @@
+# Eksploracja_danych_problem2
+Reguły asocjacyjne
